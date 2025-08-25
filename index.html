@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dictionary App Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Theme toggle -->
+  <div class="theme-toggle" aria-label="Toggle Dark Mode">
+    <input type="checkbox" id="theme-switch" />
+    <label for="theme-switch" class="switch">
+      <span class="sun"><i class="fas fa-sun"></i></span>
+      <span class="moon"><i class="fas fa-moon"></i></span>
+      <span class="ball"></span>
+    </label>
+  </div>
+
+  <!-- Background elements -->
+  <div class="night-sky"></div>
+  <div class="moon-glow"></div>
+
+  <div class="sun-container" aria-hidden="true">
+    <i class="fas fa-sun"></i>
+  </div>
+
+  <div class="clouds-container" aria-hidden="true">
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+  </div>
+
+  <!-- Dictionary App -->
+  <div class="wrapper" role="main">
+    <header><h1>English Dictionary</h1></header>
+    <div class="search-box">
+      <input
+        type="text"
+        placeholder="Search a word"
+        aria-label="Search a word"
+        required
+      />
+      <button aria-label="Search"><i class="fas fa-search"></i></button>
+    </div>
+    <p class="info-text" role="status" aria-live="polite">
+      Type any existing word and press enter or click search to get meaning,
+      example, synonyms, etc.
+    </p>
+    <div class="result-box hidden">
+      <div class="word-section">
+        <div>
+          <h2 class="word">---</h2>
+          <p class="phonetic">/--/</p>
+        </div>
+        <button class="sound-btn" aria-label="Play pronunciation">
+          <i class="fas fa-volume-up"></i>
+        </button>
+      </div>
+      <p><strong>Meaning:</strong> <span class="meaning-text">---</span></p>
+      <p><strong>Example:</strong> <span class="example-text">---</span></p>
+      <div class="synonyms" style="display:none;">
+        <p>
+          <strong>Synonyms:</strong>
+          <span class="synonym-list"></span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
